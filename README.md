@@ -1,16 +1,43 @@
-## Hi there 👋
+# AdyCircle
 
-<!--
-**yogeshdave450-sys/yogeshdave450-sys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AdyCircle is a D2C and Ecommerce Growth Marketing Agency helping brands scale through Performance Marketing, Meta Ads, Google Ads, SEO, LLM SEO, Klaviyo Email Marketing, and WhatsApp Marketing.
 
-Here are some ideas to get you started:
+## Website
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+https://adycircle.com/
+
+## Services
+
+- Performance Marketing
+- Meta Ads
+- Google Ads
+- Ecommerce SEO
+- Shopify SEO
+- LLM SEO
+- Klaviyo Email Marketing
+- WhatsApp Marketing
+- Conversion Rate Optimization
+- Customer Retention Marketing
+
+## About
+
+AdyCircle helps D2C and ecommerce brands increase revenue, improve ROAS, and build sustainable growth through data-driven marketing strategies.
+
+## Resources
+
+Website:
+https://adycircle.com/
+
+Blog:
+https://adycircle.com/blog/
+
+Services:
+https://adycircle.com/services/
+
+## Contact
+
+Email:
+hello@adycircle.com
+
+Website:
+https://adycircle.com/
